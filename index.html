@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ароматная Кофейня - Меню</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Декоративные элементы -->
+    <div class="coffee-bean">☕</div>
+    <div class="coffee-bean">☕</div>
+    <div class="coffee-bean">☕</div>
+    <div class="coffee-bean">☕</div>
+    <div class="coffee-bean">☕</div>
+
+    <!-- Шапка -->
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">
+                <div class="logo-icon">☕</div>
+                <span>Ароматная Кофейня</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                    <li><a href="#hours">Часы работы</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <h1>Добро пожаловать в мир кофе</h1>
+        <p>Откройте для себя идеальный баланс вкуса и аромата</p>
+    </section>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <!-- Специальное предложение -->
+        <div class="special-offer">
+            <h2>🎉 Счастливые часы!</h2>
+            <p>Каждый день с 15:00 до 17:00 - второй напиток в подарок!</p>
+        </div>
+
+        <!-- Секция меню -->
+        <section id="menu" class="menu-section">
+            <h2 class="section-title">Наше Меню</h2>
+            
+            <!-- Табы категорий -->
+            <div class="category-tabs">
+                <a href="#coffee" class="category-tab active">☕ Кофе</a>
+                <a href="#tea" class="category-tab">🍵 Чай</a>
+                <a href="#desserts" class="category-tab">🍰 Десерты</a>
+                <a href="#snacks" class="category-tab">🥪 Закуски</a>
+            </div>
+
+            <!-- Сетка меню - Кофе -->
+            <div class="menu-grid" id="coffee">
+                <div class="menu-item">
+                    <div class="menu-item-image">☕</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Эспрессо</h3>
+                            <span class="menu-item-price">150₽</span>
+                        </div>
+                        <p class="menu-item-description">Классический итальянский эспрессо из зерен арабики с насыщенным вкусом и ароматом</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-badge">Хит</div>
+                    <div class="menu-item-image">☕</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Капучино</h3>
+                            <span class="menu-item-price">220₽</span>
+                        </div>
+                        <p class="menu-item-description">Идеальный баланс эспрессо и вспененного молока с нежной пенкой</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">☕</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Латте</h3>
+                            <span class="menu-item-price">250₽</span>
+                        </div>
+                        <p class="menu-item-description">Мягкий сливочный вкус с двойной порцией молока и эспрессо</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-badge">Новинка</div>
+                    <div class="menu-item-image">☕</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Карамель Маккиато</h3>
+                            <span class="menu-item-price">280₽</span>
+                        </div>
+                        <p class="menu-item-description">Эспрессо с карамельным сиропом, молоком и взбитыми сливками</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">☕</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Американо</h3>
+                            <span class="menu-item-price">180₽</span>
+                        </div>
+                        <p class="menu-item-description">Классический американо с чистым вкусом и богатым ароматом</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">☕</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Моккачино</h3>
+                            <span class="menu-item-price">290₽</span>
+                        </div>
+                        <p class="menu-item-description">Шоколадное наслаждение с эспрессо, молоком и какао</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Сетка меню - Чай -->
+            <div class="menu-grid" id="tea">
+                <div class="menu-item">
+                    <div class="menu-item-image">🍵</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Зеленый чай</h3>
+                            <span class="menu-item-price">150₽</span>
+                        </div>
+                        <p class="menu-item-description">Свежий зеленый чай с антиоксидантами и нежным вкусом</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-badge">Хит</div>
+                    <div class="menu-item-image">🍵</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Чай Матча Латте</h3>
+                            <span class="menu-item-price">260₽</span>
+                        </div>
+                        <p class="menu-item-description">Японский матча с молоком и медом для энергии и гармонии</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">🍵</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Черный чай</h3>
+                            <span class="menu-item-price">130₽</span>
+                        </div>
+                        <p class="menu-item-description">Классический черный чай с бодрящим эффектом</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">🍵</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Фруктовый чай</h3>
+                            <span class="menu-item-price">170₽</span>
+                        </div>
+                        <p class="menu-item-description">Ягодный микс с ярким вкусом и ароматом лета</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Сетка меню - Десерты -->
+            <div class="menu-grid" id="desserts">
+                <div class="menu-item">
+                    <div class="menu-item-image">🍰</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Чизкейк Нью-Йорк</h3>
+                            <span class="menu-item-price">320₽</span>
+                        </div>
+                        <p class="menu-item-description">Классический чизкейк с клубничным соусом</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-badge">Хит</div>
+                    <div class="menu-item-image">🍰</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Тирамису</h3>
+                            <span class="menu-item-price">350₽</span>
+                        </div>
+                        <p class="menu-item-description">Итальянский десерт с маскарпоне и эспрессо</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">🍰</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Шоколадный фондан</h3>
+                            <span class="menu-item-price">380₽</span>
+                        </div>
+                        <p class="menu-item-description">Тающий шоколадный кекс с жидким центром</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">🍰</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Круассан с шоколадом</h3>
+                            <span class="menu-item-price">180₽</span>
+                        </div>
+                        <p class="menu-item-description">Слоеный круассан с растопленным шоколадом</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Сетка меню - Закуски -->
+            <div class="menu-grid" id="snacks">
+                <div class="menu-item">
+                    <div class="menu-item-image">🥪</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Сэндвич с индейкой</h3>
+                            <span class="menu-item-price">290₽</span>
+                        </div>
+                        <p class="menu-item-description">Свежий хлеб с индейкой, сыром и овощами</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-badge">Новинка</div>
+                    <div class="menu-item-image">🥪</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Авокадо тост</h3>
+                            <span class="menu-item-price">270₽</span>
+                        </div>
+                        <p class="menu-item-description">Тост с авокадо, яйцом пашот и семенами чиа</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">🥪</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Салат Цезарь</h3>
+                            <span class="menu-item-price">320₽</span>
+                        </div>
+                        <p class="menu-item-description">Классический салат с курицей и пармезаном</p>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image">🥪</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Брускетта</h3>
+                            <span class="menu-item-price">220₽</span>
+                        </div>
+                        <p class="menu-item-description">Гренки с помидорами, базиликом и моцареллой</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция о нас -->
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>О нашей кофейне</h2>
+                    <p>Добро пожаловать в "Ароматную Кофейню" - место, где каждый напиток превращается в искусство. Мы с 2018 года радуем гостей идеальным кофе и уютной атмосферой.</p>
+                    <p>Наши бариста - настоящие профессионалы, которые знают все тонкости приготовления кофе. Мы используем только отборные зерна из лучших регионов мира.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">🌍</div>
+                            <div>
+                                <strong>Зерна со всего мира</strong>
+                                <p>Прямые поставки от фермеров</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">☕</div>
+                            <div>
+                                <strong>Профессиональные бариста</strong>
+                                <p>Чемпионы России по кофе</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🌿</div>
+                            <div>
+                                <strong>Эко-подход</strong>
+                                <p>Биоразлагаемая упаковка</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">💝</div>
+                            <div>
+                                <strong>Программа лояльности</strong>
+                                <p>Бонусы за каждый визит</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    ☕
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section" id="contacts">
+                <h3>Контакты</h3>
+                <p>📍 ул. Кофейная, 42</p>
+                <p>📞 +7 (999) 123-45-67</p>
+                <p>✉️ info@aromatnaya.ru</p>
+            </div>
+            
+            <div class="footer-section" id="hours">
+                <h3>Часы работы</h3>
+                <ul>
+                    <li>Пн-Пт: 7:00 - 22:00</li>
+                    <li>Сб: 8:00 - 23:00</li>
+                    <li>Вс: 9:00 - 21:00</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Мы в соцсетях</h3>
+                <ul>
+                    <li>📷 Instagram: @aromatnaya_coffee</li>
+                    <li>📘 Facebook: /aromatnayacoffee</li>
+                    <li>🐦 Twitter: @aromatnaya_coffee</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Подписка на новости</h3>
+                <p>Получайте информацию о акциях и новинках первыми!</p>
+                <p style="margin-top: 1rem;">📧 Подпишитесь на нашу рассылку</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Ароматная Кофейня. Все права защищены. Сделано с ❤️ и ☕</p>
+        </div>
+    </footer>
+</body>
+</html>
